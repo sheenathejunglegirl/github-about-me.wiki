@@ -13,9 +13,9 @@ Check status of the repository
 $ git status
 ```
 # Track a File in the Repository
-Create a new file which we can then 
+Create a new file which we can then stage and commit to the repo.
+Create the file with your text editor of choice.
 ```
-$ <create index.html>
 $ git add index.html
 $ git commit -m "Initial add of template page"
 $ git log
