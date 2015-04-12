@@ -1,6 +1,6 @@
 ## Inital setup
 ### Git
-Download & run [installer](http://git-scm.com/downloads)
+Setup [Git](https://help.github.com/articles/set-up-git/)
 ### Github
 Create an account on [GitHub](https://github.com/join)
 
