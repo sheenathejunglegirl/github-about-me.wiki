@@ -7,7 +7,7 @@ $ git remote add origin git@github.com:<GitHub username>/github-about-me.git
 $ git push -u origin master
 ```
 # Verify your changes
-Check your repository https://github.com/<GitHub username>/github-about-me 
+Check your repository [https://github.com/<GitHub username>/github-about-me ](https://github.com/sheenathejunglegirl/github-about-me )
 # Add a README.md file
 Create and open README.md in your text editor and paste the following markdown.
 ```
@@ -23,6 +23,6 @@ $ git commit -m "Added Readme"
 $ git push -u origin master
 ```
 # Verify your changes
-Check your repository https://github.com/<GitHub username>/github-about-me 
+Check your repository [https://github.com/<GitHub username>/github-about-me](https://github.com/sheenathejunglegirl/github-about-me) 
 
 Next [[Branching & Merging]]
