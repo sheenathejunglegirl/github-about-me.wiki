@@ -21,4 +21,4 @@ $ git commit -m "Initial add of template page"
 $ git log
 ```
 
-Next [[]]
+Next [[Push to a Remote Repository]]
