@@ -5,5 +5,5 @@ Perform [[Initial Setup]]
 2. [[Push to a Remote Repository]]
 3. [[Fork a Repository]]
 4. [[Create a Branch]]
-5. [[Github Pages]]
+5. [[Merge a Branch]]
 
