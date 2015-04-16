@@ -16,4 +16,4 @@ $ git commit -m "Changing background color"
 $ git push origin master
 ```
 
-Next [[Merge the Branch]]
+Next [[Merge a Branch]]
