@@ -25,4 +25,4 @@ $ git push -u origin master
 # Verify your changes
 Check your repository [https://github.com/\<GitHub username\>/github-about-me](https://github.com/sheenathejunglegirl/github-about-me) 
 
-Next [[Forking a Repository]]
+Next [[Fork a Repository]]
