@@ -16,8 +16,8 @@ $ git status
 Create all of the files from [github-about-me](https://github.com/sheenathejunglegirl/github-about-me)
 Create the file with your text editor of choice.
 ```
-$ git add index.html
-$ git commit -m "Initial add of template page"
+$ git add .
+$ git commit -m "Adding template github page and styles"
 $ git log
 ```
 
