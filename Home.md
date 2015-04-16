@@ -1,5 +1,5 @@
 # Step-by-Step Tutorial
-Perform [[Initial Setup]]
+Perform the [[Initial Setup]]
 
 1. [[Create a Local Repository]]
 2. [[Push to a Remote Repository]]
