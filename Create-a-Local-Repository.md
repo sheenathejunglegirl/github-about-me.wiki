@@ -12,8 +12,8 @@ Check status of the repository
 ```
 $ git status
 ```
-# Track a File in the Repository
-Create a new file which we can then stage and commit to the repo.
+# Track Files in the Repository
+Create all of the files from [github-about-me](https://github.com/sheenathejunglegirl/github-about-me)
 Create the file with your text editor of choice.
 ```
 $ git add index.html
