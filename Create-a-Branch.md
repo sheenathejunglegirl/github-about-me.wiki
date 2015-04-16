@@ -13,6 +13,7 @@ Verify changes on localhost:8000
 ```
 $ git add .
 $ git commit -m "Changing background color"
+$ git push origin master
 ```
 
 Next [[Merge the Branch]]
