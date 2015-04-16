@@ -11,4 +11,4 @@ $ git clone git@github.com:sheenathejunglegirl/github-about-me.git
 # Add Information 
 Edit index.html and replace brackets with your information. Replace resume.pdf with your Resume.
 
-Next [[Creating a Branch]]
+Next [[Create a Branch]]
